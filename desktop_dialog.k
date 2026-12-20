@@ -1,7 +1,7 @@
 namespace desktop_dialog;
 
 import std;
-import .internal.core;
+import .internal.desktop_dialog_core;
 
 struct DialogHost {
     parent_alive: bool = true,
@@ -30,7 +30,7 @@ fn open_dialog(host: DialogHost&, kind: i64, buttons: i64) -> DialogResult {
     if host.modal_busy {
         return DialogResult { ok: false, rc: 2, .. };
     }
-    if !core::valid_kind(kind) || buttons < 1 || buttons > 3 {
+    if !desktop_dialog_core::valid_kind(kind) || buttons < 1 || buttons > 3 {
         return DialogResult { ok: false, rc: 3, .. };
     }
     host.modal_busy = true;
