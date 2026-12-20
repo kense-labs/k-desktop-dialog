@@ -1,6 +1,6 @@
 # k-desktop-dialog
 
-K1325 · 原生对话框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1325 · 原生对话框 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 原生系统文件/确认对话框调度器，防止同一父窗口重入并发弹出模态框并在父窗关闭时拒绝打开。
 
@@ -11,7 +11,7 @@ K1325 · 原生对话框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import desktop_dialog;`：
 
 ```sh
-k add kense-labs/k-desktop-dialog --version "^0.1.0"
+k add kense-labs/k-desktop-dialog --version "^0.1.1"
 k lock
 k audit
 ```
