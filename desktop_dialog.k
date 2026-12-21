@@ -15,7 +15,7 @@ struct DialogResult {
     dialog_id: i64  = 0,
 }
 
-fn dialog_diagnostic(rc: i64) -> const u8[:] {
+inline fn dialog_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "parent_window_closed"; }
     if rc == 2 { return "modal_dialog_already_open"; }
@@ -23,7 +23,7 @@ fn dialog_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn open_dialog(host: DialogHost&, kind: i64, buttons: i64) -> DialogResult {
+inline fn open_dialog(host: DialogHost&, kind: i64, buttons: i64) -> DialogResult {
     if !host.parent_alive {
         return DialogResult { ok: false, rc: 1, .. };
     }
